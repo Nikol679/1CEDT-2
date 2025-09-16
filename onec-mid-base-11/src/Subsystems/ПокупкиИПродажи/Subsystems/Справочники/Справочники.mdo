@@ -14,5 +14,6 @@
   <content>Catalog.Организации</content>
   <content>Catalog.ДК_ДолжностиКонтактныхЛиц</content>
   <content>Catalog.ДК_КонтактныеЛица</content>
+  <content>CommonModule.ДК_РаботаСФормамиДокументовКлиентСервер</content>
   <parentSubsystem>Subsystem.ПокупкиИПродажи</parentSubsystem>
 </mdclass:Subsystem>
